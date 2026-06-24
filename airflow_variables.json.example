@@ -1,0 +1,12 @@
+{
+    "AWS_REGION": "us-west-2",
+    "BEDROCK_ACCESS_KEY": "<your-aws-access-key-id>",
+    "BEDROCK_SECRET_KEY": "<your-aws-secret-access-key>",
+    "OPEN_AI_SECRET_KEY": "<your-openai-secret-key>",
+    "REMOTE_CHROMEDRIVER_URL": "remote_chromedriver:4444/wd/hub",
+    "S3_BUCKET_NAME": "rts3.0",
+    "S3_BUCKET_PREFIX": "qa",
+    "PHOENIX_SERVER_URL": "",
+    "PHOENIX_PROJECT_NAME": "rts-package-engine",
+    "PHOENIX_API_KEY": ""
+}

@@ -1,0 +1,12 @@
+selenium==4.35.0
+jinja2>=3.1
+weasyprint>=62.0
+python-dotenv==1.1.0
+pydantic==2.11.6
+boto3>=1.35.55
+apache-airflow-providers-mysql>=5.7.3
+apache-airflow-providers-amazon>=8.0.0
+openai>=1.0.0
+openinference-instrumentation-openai>=0.1.0
+openinference-instrumentation-bedrock>=0.1.0
+arize-phoenix-otel>=0.1.0
